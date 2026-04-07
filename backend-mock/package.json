@@ -1,0 +1,15 @@
+{
+  "name": "synara-backend-mock",
+  "version": "1.0.0",
+  "description": "Backend mock para SYNARA Fase 1 usando JSON Server",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3001",
+    "start:cors": "json-server --watch db.json --port 3001 --middlewares cors-middleware.js"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  },
+  "keywords": ["mock", "json-server", "synara", "fase-1"],
+  "author": "SYNARA Team",
+  "license": "MIT"
+}

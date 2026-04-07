@@ -1,0 +1,19 @@
+/* SYNARA Color Palette - Requested Hex Codes */
+:root {
+  --synara-bg: #FEF4EC; // Cream background
+  --synara-card: #51338A; // Deep Purple for sidebar and cards
+  --synara-primary: #FFFFFF; // Changing primary to White for contrast on Deep Purple
+  --synara-secondary: #9575CD;
+  --synara-text: #2C003E;
+  --synara-text-muted: rgba(44, 0, 62, 0.6);
+  --synara-accent: #7E57C2;
+  --synara-gradient: linear-gradient(135deg, #2C003E 0%, #B39DDB 100%);
+  --synara-glass: rgba(255, 255, 255, 0.9);
+}
+
+body {
+  margin: 0;
+  font-family: inherit;
+  background-color: var(--synara-bg);
+  color: var(--synara-text);
+}
